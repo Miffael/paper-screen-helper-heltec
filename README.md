@@ -1,16 +1,16 @@
 # paper-screen-helper-heltec
 
-Монорепозиторий проекта настольного E-Ink экрана на базе **Heltec Wireless Paper V1.1** (`ESP32-S3FN8`, `250×122`) с компаньоном для Android.
+Monorepo for a desktop E-Ink display powered by **Heltec Wireless Paper V1.1** (`ESP32-S3FN8`, `250×122`) and its Android companion app.
 
-## Структура репозитория
+## Repository Structure
 
-- `firmware/` — прошивка для платы Heltec Wireless Paper V1.1 (PlatformIO, Arduino framework).
-- `android/` — Android-приложение (Material Design 3).
+- `firmware/` — ESP32-S3 firmware for Heltec Wireless Paper V1.1 (PlatformIO, Arduino framework).
+- `android/` — Android companion app (Material Design 3).
 
-## Ключевые архитектурные принципы
+## Core Architectural Principles
 
-- **Формат обмена (JSON + `card_type`):** плата принимает структурированный JSON с полем `card_type` (календарь и будущие карточки, например умный дом).
-- **Питание и размещение:** стационарный настольный экран с постоянным питанием по USB.
-- **Связь:** основное подключение телефона с платой по BLE; в дальнейшем плата сможет получать данные умного дома по Wi-Fi, причём настройка и переключение Wi-Fi сетей выполняются с телефона.
-- **UI приложения:** стандартные формы и компоненты Material Design 3; кастомные компоненты добавляются только для нестандартной логики.
-- **Приватность и безопасность:** персональные данные, учётные записи, токены и секреты хранятся только на телефоне и не попадают в репозиторий и на плату. На плату передаются только заданные в приложении псевдонимы (или базовые метки вроде `email 1`, `profile 1`), а подключения BLE и Wi-Fi и локальное хранение данных защищаются.
+- **JSON Card Protocol (`card_type`):** the board receives structured JSON payloads discriminated by a `card_type` field (calendar events initially, with room for future cards such as smart-home status).
+- **Power & Placement:** stationary desktop display with continuous USB power.
+- **Connectivity:** primary phone-to-board communication uses BLE; future smart-home integrations can fetch data over Wi-Fi, with Wi-Fi provisioning and network switching controlled from the Android app.
+- **Android UI:** built with standard Material Design 3 forms and components; custom UI components are introduced only for non-standard features or complex logic.
+- **Privacy & Security:** personal data, accounts, tokens, and credentials stay on the phone and are never stored on the board or committed to Git. Only user-defined aliases (or generic defaults such as `email 1`, `profile 1`) are sent to the board, and BLE, Wi-Fi, and local storage are protected.

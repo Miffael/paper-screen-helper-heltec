@@ -1,11 +1,11 @@
 # Android Companion App
 
-Приложение-компаньон для управления настольным E-Ink экраном **Heltec Wireless Paper V1.1**.
+Android companion application for managing the **Heltec Wireless Paper V1.1** desktop E-Ink display.
 
-## Планируемые возможности
+## Planned Capabilities
 
-- Агрегация событий из системных календарей Android (`CalendarContract`) для подключённых аккаунтов (Google, Microsoft Outlook и др.).
-- Назначение безопасных псевдонимов для аккаунтов (с базовыми значениями по умолчанию `email 1`, `profile 1` и т.д.), без отправки реальных адресов почты, имён и токенов на плату.
-- Передача карточек в формате JSON (`card_type`) на плату по BLE.
-- Настройка и переключение Wi-Fi сети на плате прямо с телефона (включая отдельную сеть умного дома).
-- Интерфейс на базе стандартных форм и компонентов **Material Design 3**.
+- Aggregate upcoming events from Android system calendars (`CalendarContract`) across connected accounts (Google, Microsoft Outlook, etc.).
+- Map accounts to user-defined aliases (falling back to generic labels such as `email 1`, `profile 1`) without sending real email addresses, names, or tokens to the board.
+- Send structured JSON cards (`card_type`) to the board over BLE.
+- Provision and switch Wi-Fi networks on the board directly from the phone (including a dedicated smart-home network).
+- Build screens using standard **Material Design 3** forms and components.
