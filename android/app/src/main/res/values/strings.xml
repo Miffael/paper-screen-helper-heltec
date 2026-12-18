@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paper Screen</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_calendars">Calendars</string>
+    <string name="tab_settings">Settings</string>
+    <string name="permission_title">Calendar permission required</string>
+    <string name="permission_body">Grant calendar read access to aggregate upcoming events from all accounts configured on your phone. Account names stay on this device.</string>
+    <string name="permission_grant">Grant access</string>
+    <string name="refresh_action">Refresh</string>
+    <string name="board_preview_heading">E-Ink Board Preview (250×122)</string>
+    <string name="board_preview_empty">No upcoming events in the next 14 days for selected accounts.</string>
+    <string name="all_events_heading">All Upcoming Events</string>
+    <string name="all_day_label">All day</string>
+    <string name="calendars_heading">Calendar Accounts</string>
+    <string name="calendars_subtitle">Select which accounts to include in the feed and assign safe aliases for the board.</string>
+    <string name="calendars_empty">No calendar accounts found on this device. Enable calendar sync in Outlook or Android Account settings.</string>
+    <string name="calendars_count_fmt">%1$d calendar(s)</string>
+    <string name="effective_alias_fmt">Board label: %1$s</string>
+    <string name="edit_alias_desc">Edit alias</string>
+    <string name="alias_dialog_title">Account alias</string>
+    <string name="alias_dialog_hint">Alias shown on board</string>
+    <string name="alias_dialog_helper">Leave blank to use an anonymous fallback label (such as email 1 or profile 1).</string>
+    <string name="save_action">Save</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="settings_language_heading">Interface Language</string>
+    <string name="language_en">English</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_uk">Українська</string>
+    <string name="settings_theme_heading">Theme (Phone &amp; Board)</string>
+    <string name="settings_theme_note">Applies to both this app and the E-Ink display payload.</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_board_heading">Board Connection</string>
+    <string name="settings_board_note">BLE pairing, 1-minute board refresh, and phone-managed Wi-Fi provisioning will be added in the next step.</string>
+    <string name="payload_json_heading">Board JSON Envelope Preview</string>
+</resources>

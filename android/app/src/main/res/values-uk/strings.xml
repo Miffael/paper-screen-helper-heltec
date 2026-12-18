@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paper Screen</string>
+    <string name="tab_preview">Перегляд</string>
+    <string name="tab_calendars">Акаунти</string>
+    <string name="tab_settings">Налаштування</string>
+    <string name="permission_title">Потрібен доступ до календаря</string>
+    <string name="permission_body">Надайте доступ до читання календарів, щоб збирати найближчі події з усіх акаунтів на телефоні. Адреси пошти залишаються лише на пристрої.</string>
+    <string name="permission_grant">Надати доступ</string>
+    <string name="refresh_action">Оновити</string>
+    <string name="board_preview_heading">Прев’ю екрана E-Ink (250×122)</string>
+    <string name="board_preview_empty">На найближчі 14 днів для вибраних акаунтів подій немає.</string>
+    <string name="all_events_heading">Усі найближчі події</string>
+    <string name="all_day_label">Увесь день</string>
+    <string name="calendars_heading">Акаунти календарів</string>
+    <string name="calendars_subtitle">Виберіть акаунти для стрічки та задайте безпечні псевдоніми для екрана.</string>
+    <string name="calendars_empty">Акаунти календарів не знайдено. Увімкніть синхронізацію календаря в Outlook або налаштуваннях акаунтів Android.</string>
+    <string name="calendars_count_fmt">Календарів: %1$d</string>
+    <string name="effective_alias_fmt">Мітка на екрані: %1$s</string>
+    <string name="edit_alias_desc">Змінити псевдонім</string>
+    <string name="alias_dialog_title">Псевдонім акаунта</string>
+    <string name="alias_dialog_hint">Псевдонім для екрана</string>
+    <string name="alias_dialog_helper">Залиште порожнім для базової мітки без персональних даних (наприклад, email 1 або profile 1).</string>
+    <string name="save_action">Зберегти</string>
+    <string name="cancel_action">Скасувати</string>
+    <string name="settings_language_heading">Мова інтерфейсу</string>
+    <string name="language_en">English</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_uk">Українська</string>
+    <string name="settings_theme_heading">Тема (телефон і плата)</string>
+    <string name="settings_theme_note">Застосовується одночасно до застосунку та відображення на E-Ink платі.</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="settings_board_heading">Підключення плати</string>
+    <string name="settings_board_note">Парування через BLE, щохвилинне оновлення та налаштування Wi-Fi з телефону будуть додані на наступному кроці.</string>
+    <string name="payload_json_heading">Прев’ю JSON-пакета для плати</string>
+</resources>
